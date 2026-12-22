@@ -1,75 +1,56 @@
-# ![https://fargoz.com.co](https://raw.githubusercontent.com/FARGOZ/FARGOZ/main/assets/Logo.jpg) Hola, mi nombre es Farley Gonzalez 👋
-### Programador Freelance
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/perfil/portada-oscuro.png">
+  <img src="assets/perfil/portada-claro.png" width="100%" alt="FARGOZ. IA aplicada, automatización y datos. Ilustración de una serie temporal, un documento con referencias y un flujo de trabajo.">
+</picture>
 
-![https://github.com/FARGOZ](https://raw.githubusercontent.com/FARGOZ/FARGOZ/main/assets/FARGOZ%20Banner.jpg)
+# Farley Giovanni González Londoño
 
-<!-- ## 👋 &nbsp;Hey there! I'm FARGOZ -->
+Soy **ingeniero de sistemas** en El Bagre, Antioquia. Desarrollo software para automatizar tareas documentales y analizar datos operativos. Trabajo con **Python, SQL y APIs REST**. He combinado el desarrollo de software institucional con la formación en programación y tecnología en el **Centro de Formación Minero Ambiental del SENA**.
 
-<!--### 👨🏻‍💻 &nbsp;About Me-->
+[Proyectos destacados](#proyectos-destacados) · [Experiencia y herramientas](#experiencia-y-herramientas) · [LinkedIn](https://www.linkedin.com/in/fargoz/)
 
-Soy ingeniero de Sistemas profesional desde hace más de tres años.
+## Proyectos destacados
 
-Desde el 2018 vengo trabajando en temas de formación y creé [**FARGOZCreativo**](https://fargozcreativo.com), con la finalidad de apoyar a las empresas PYME del municipio de El Bagre Antioquia - Colombia en el desarrollo de su identidad corporativa y desde el 2019 incursionando en la industria del desarrollo de software. Desde entonces me he dedicado a especializarme en el desarrollo de aplicaciones, colaborando con empresas locales, creando varios sitios web y Apps.
+### Sentinel-ML · Anomalías en sensores y maquinaria
 
-Desde el 2019 empiezo a trabajar en procesos formativos, creando contenidos de programación y compartiendo mi experiencia como desarrollador. Actualmente sigo laborando como educador devolviendo de alguna manera todo el conocimiento que la comunidad ha compartido conmigo de forma gratuita a lo largo de los años.
+Diseñé y lideré el desarrollo técnico de un sistema que recibe telemetría y detecta anomalías con **Isolation Forest o Random Forest**, según la disponibilidad de etiquetas. Con **SHAP** muestra qué variables contribuyeron a cada alerta. Integra **Python, scikit-learn, FastAPI y persistencia SQL**. La demostración usa telemetría sintética.
 
+[Explorar Sentinel-ML](https://github.com/FARGOZ/Sentinel-ML#readme) · [Pruebas automatizadas](https://github.com/FARGOZ/Sentinel-ML/actions/workflows/ci.yml)
 
-<!--
-💡 &nbsp;I like to explore new technologies and develop software solutions and quick hacks.\
-🎓 &nbsp;I'm currently studying Computer Science and Mathematics at the University of Massachusetts Amherst.\
-🌱 &nbsp;I'm on track for learning more about Artificial Intelligence, Systems Design, and Cloud Architecture.\
-✍️ &nbsp;In my free time, I pursue Graphic Design and Blog Writing as hobbies/side hustles.\
-💬 &nbsp;Feel free to reach out to me for pro bono consulting and volunteering, or just for some interesting discussion.\
-✉️ &nbsp;You can shoot me an email at avsingh@umass.edu! I'll try to respond as soon as I can.\
-📄 &nbsp;Please have a look at my [Résumé](https://www.adityavsingh.com/resume.html) for more details about me. I'm open to feedback and suggestions!-->
+### GEMA · RAG local para automatización documental
 
+Desarrollé un asistente que procesa documentos PDF, recupera fragmentos con **SQLite FTS5 y búsqueda vectorial** y usa un modelo de lenguaje para generar borradores en Word y Excel. Las referencias al documento y a la página permiten revisar el origen de la información.
 
-### 🛠 &nbsp;Tecnologías:
+[Explorar GEMA](https://github.com/FARGOZ/GEMA#readme) · [Evaluación de recuperación y citas](https://github.com/FARGOZ/GEMA/blob/main/scripts/eval_rag.py)
 
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=Java&logoColor=FFA518)&nbsp;
-![Flask](https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)\
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Illustrator](https://img.shields.io/badge/-Illustrator-05122A?style=flat&logo=adobe-illustrator)&nbsp;
-![Photoshop](https://img.shields.io/badge/-Photoshop-05122A?style=flat&logo=adobe-photoshop)&nbsp;
-![InDesign](https://img.shields.io/badge/-InDesign-05122A?style=flat&logo=adobe-indesign)
-<!--![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-![R (Statistics)](https://img.shields.io/badge/-R-05122A?style=flat&logo=R&logoColor=276DC3)\
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=django&logoColor=092E20)&nbsp;
-!![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)\
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![RStudio](https://img.shields.io/badge/-RStudio-05122A?style=flat&logo=rstudio)&nbsp;
-![Eclipse](https://img.shields.io/badge/-Eclipse-05122A?style=flat&logo=eclipse-ide&logoColor=2C2255)\-->
+### SOFI · Automatización de estudios previos
 
-### ⚙️ &nbsp;GitHub Analytics:
+Diseñé la arquitectura funcional y lideré el desarrollo técnico con el Equipo PREVIOS del Centro de Formación Minero Ambiental. SOFI consolida solicitudes de insumos, normaliza las unidades de las cotizaciones y prepara borradores en Word y anexos en Excel.
 
-<p align="center">
-  <a href="https://github.com/FARGOZ">
-    <img alt="Mi Estatus" height="180em" src="https://github-readme-stats.vercel.app/api?username=FARGOZ&show_icons=true"/>
-    <img alt="Top de Lenguajes" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FARGOZ&layout=compact"/>
-</p>
+[Ver el caso de SOFI](https://github.com/FARGOZ/SOFI-Estudio-de-Caso#readme) · [Ver comprobaciones del proceso](https://github.com/FARGOZ/SOFI-Estudio-de-Caso/blob/main/validacion.md)
 
+### BeeStation · Datos de campo sin conexión
 
-### 🤝🏻 &nbsp;Encuéntrame en:
+Participé como desarrollador en un proyecto de monitoreo apícola. Un **ESP32** registra mediciones en microSD. El equipo importa las muestras por USB o desde la tarjeta para consultar las lecturas por colmena. El estudio de V2 documenta el recorrido con datos de prueba.
 
-<p align="center">
-<a href="https://www.fargozcreativo.com"><img src="https://img.shields.io/badge/-fargozcreativo.com-3423A6?style=flat&logo=Google-Chrome&logoColor=white"/></a>
-<a href="https://linkedin.com/in/fargoz"><img src="https://img.shields.io/badge/-@FARGOZ-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:gonzalezfarley@hotmail.com"><img src="https://img.shields.io/badge/-gonzalezfarley@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/fargozcreativo/"><img src="https://img.shields.io/badge/-@FARGOZCreativo-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
-<a href="https://www.facebook.com/fargozdev"><img src="https://img.shields.io/badge/-@FARGOZDev-1877F2?style=flat&logo=Facebook&logoColor=white"/></a>
-<a href="https://www.behance.net/FARGOZ"><img src="https://img.shields.io/badge/-@FARGOZ-1769FF?style=flat&logo=Behance&logoColor=white"/></a>
-</p>
+[Ver el caso de BeeStation y su equipo](https://github.com/FARGOZ/BeeStation-Estudio-de-Caso#readme) · [Ver arquitectura de captura e importación](https://github.com/FARGOZ/BeeStation-Estudio-de-Caso/blob/main/arquitectura/README.md)
 
------
-Credito: [Aditya Vikram Singh](https://github.com/AVS1508)
+## Experiencia y herramientas
 
-Última edición: 28/03/2024
+- **Desarrollo e integración.** Python, FastAPI, APIs REST, PHP y JavaScript.
+- **Datos e IA aplicada.** SQL, SQLite, MySQL y MariaDB. Detección de anomalías con scikit-learn e integración de modelos de lenguaje en flujos RAG.
+- **Formación.** Ingeniería de Sistemas. Formación complementaria en analítica de datos y experiencia como instructor en el SENA. Inglés técnico de lectura intermedia.
+
+<details>
+  <summary>Otros proyectos de software institucional y educación</summary>
+
+- [NANCY Móvil](https://github.com/FARGOZ/Nancy-Movil-Estudio-de-Caso#readme) · Captación de aspirantes en campo con una cola local en SQLite.
+- [Dialoga](https://github.com/FARGOZ/Dialoga-Estudio-de-Caso#readme) · Simulador académico de atención telefónica.
+- [Gestiona](https://github.com/FARGOZ/Gestiona-Estudio-de-Caso#readme) · Simulador académico de gestión documental.
+- [Fundación Emincut](https://github.com/FARGOZ/ProyectoWeb_Fund.Emincut#readme) y [Agroambientales](https://github.com/FARGOZ/ProyectoWeb_Asoagroambientales#readme) · Proyectos web institucionales y comunitarios de El Bagre.
+
+</details>
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/fargoz/) · [Portafolio de diseño en Behance](https://www.behance.net/FARGOZ)
