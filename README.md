@@ -23,6 +23,12 @@ Desarrollé un asistente que procesa documentos PDF, recupera fragmentos con **S
 
 [Explorar GEMA](https://github.com/FARGOZ/GEMA#readme) · [Evaluación de recuperación y citas](https://github.com/FARGOZ/GEMA/blob/main/scripts/eval_rag.py)
 
+### EvacreIA · IA como apoyo a la formación
+
+Coformulé el proyecto y desarrollé el aplicativo, que organiza contenidos de Educación Física en seis estaciones. El **asistente de IA integrado** apoya el proceso formativo al responder preguntas y aclarar conceptos del tema que el estudiante está trabajando.
+
+[Ver el estudio de caso de EvacreIA](https://github.com/FARGOZ/EvacreIA-Estudio-de-Caso#readme)
+
 ### SOFI · Automatización de estudios previos
 
 Diseñé la arquitectura funcional y lideré el desarrollo técnico con el Equipo PREVIOS del Centro de Formación Minero Ambiental. SOFI consolida solicitudes de insumos, normaliza las unidades de las cotizaciones y prepara borradores en Word y anexos en Excel.
